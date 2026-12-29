@@ -1,0 +1,17 @@
+{
+ "name": "semib_cct",
+ "group": "SEMISL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the supervised-only reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.2948,
+ "chance": 0.3036,
+ "first10_loss": 0.91643,
+ "last10_loss": 0.12252,
+ "gpu_h": 0.026,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 16:05",
+ "notes": "CCT (Ouali et al. 2020): main decoder + 3 auxiliary decoders on perturbed encoder features of unlabelled frames (feature noise x U(0.7, 1.3), feature dropout 0.5, spatial dropout 0.5); MSE of their softmax to the main decoder's detached softmax, weight ramped to 1 over the first 40 %; 502 labelled / 4525 unlabelled frames; 4000 steps; seed 777"
+}
